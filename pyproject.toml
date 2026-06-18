@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "resume-keyword-analyzer"
+version = "0.1.0"
+description = "Compare resumes with job descriptions and generate keyword match reports."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Your Name" }
+]
+dependencies = []
+
+[project.scripts]
+resume-analyzer = "resume_analyzer.cli:main"
+resume-analyzer-web = "resume_analyzer.web:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

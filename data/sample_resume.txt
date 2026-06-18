@@ -1,0 +1,18 @@
+Priya Sharma
+
+Python Developer
+
+Skills:
+- Python
+- SQL
+- Data analysis
+- Dashboard development
+- Git and GitHub
+
+Projects:
+- Built a sales dashboard that summarizes monthly revenue and customer trends.
+- Created Python scripts to clean CSV files and prepare reports.
+
+Experience:
+- Worked with Excel datasets and wrote SQL queries for reporting.
+
